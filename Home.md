@@ -10,8 +10,8 @@ API TEST等。
 
 # 整体架构
 ![整体架构](https://github.com/lilinghell/gateway/blob/master/doc/img/1.png)
-#四大能力中心
+# 四大能力中心
 ![四大能力中心](https://github.com/lilinghell/gateway/blob/master/doc/img/2.png)
-#亮点
+# 亮点
 ![亮点](https://github.com/lilinghell/gateway/blob/master/doc/img/3.png)
 
