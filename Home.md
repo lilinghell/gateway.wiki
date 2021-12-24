@@ -9,9 +9,9 @@ API TEST等。
 4、API 运营监控能力:API 实时监控、业务场景运营监控;
 
 # 整体架构
-![整体架构](https://github.com/lilinghell/gateway/blob/master/doc/img/1.jpg)
+![整体架构](https://github.com/lilinghell/gateway/blob/main/doc/img/1.jpg)
 # 四大能力中心
-![四大能力中心](https://github.com/lilinghell/gateway/blob/master/doc/img/2.jpg)
+![四大能力中心](https://github.com/lilinghell/gateway/blob/main/doc/img/2.jpg)
 # 亮点
-![亮点](https://github.com/lilinghell/gateway/blob/master/doc/img/3.jpg)
+![亮点](https://github.com/lilinghell/gateway/blob/main/doc/img/3.jpg)
 
